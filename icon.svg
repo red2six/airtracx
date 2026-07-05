@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title>AirTracX</title>
+  <rect width="512" height="512" rx="112" fill="#080b10"/>
+  <circle cx="256" cy="256" r="198" fill="#0f172a"/>
+  <circle cx="256" cy="256" r="174" fill="none" stroke="#38bdf8" stroke-opacity=".34" stroke-width="14"/>
+  <path fill="#e0f2fe" d="M415 310v-48l-126-79V88c0-23-19-42-42-42s-42 19-42 42v95L79 262v48l126-39v76l-39 31v40l81-23 81 23v-40l-39-31v-76l126 39Z"/>
+  <path fill="#38bdf8" fill-opacity=".28" d="M289 183V88c0-23-19-42-42-42v349l81 23v-40l-39-31v-76l126 39v-48l-126-79Z"/>
+</svg>
